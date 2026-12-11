@@ -1,0 +1,26 @@
+{
+  "name": "성경찬송 - 서해중앙교회",
+  "short_name": "성경찬송",
+  "description": "서해중앙교회 개역개정 성경 · 365일 통독 · 새찬송가 645장 · 교독문 137편 · 설교",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#00754A",
+  "theme_color": "#00754A",
+  "lang": "ko-KR",
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
